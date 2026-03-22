@@ -13,3 +13,6 @@ headers = {
 # Здесь нам уже не нужны params, так как в ссылке next_url уже есть все токены пагинации
 res = requests.get(next_url, headers=headers)
 print(json.dumps(res.json(), indent=4))
+
+
+''
